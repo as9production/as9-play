@@ -1,4 +1,4 @@
-# AS9 Play
+# AS9-PLAY
 
 Tu viens pour jouer, tu restes pour découvrir.
 
