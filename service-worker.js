@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kma-play-static-v1';
+const CACHE_NAME = 'as9-play-static-v026';
 const STATIC_FILES = ['./manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(STATIC_FILES)).then(() => self.skipWaiting()));
